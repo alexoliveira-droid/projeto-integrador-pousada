@@ -1,0 +1,25 @@
+[
+    {
+        "nome": "Alex Lopes de Oliveira",
+        "cpf": "18296495821",
+        "telefone": "11941509149",
+        "cidade": "São Paulo",
+        "email": "alex.oliveira@alotecservicos.com.br"
+    },
+    {
+        "nome": "Alex Lopes de Oliveira",
+        "cpf": "11122233344",
+        "telefone": "11990999999",
+        "cidade": "São Paulo",
+        "email": "aluno@unisa.com.br",
+        "valor_hospedagem": 380.0,
+        "consumos": [
+            {
+                "produto": "coca cola lata",
+                "valor_unitario": 6.0,
+                "quantidade": 2,
+                "valor_total": 12.0
+            }
+        ]
+    }
+]
